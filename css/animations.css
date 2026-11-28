@@ -1,0 +1,186 @@
+/* ==========================================================================
+   NENDA Motion & Keyframe Animation System
+   ========================================================================== */
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-enter {
+  animation: pageEnter 0.34s var(--ease-standard) both;
+}
+
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.modal-animate {
+  animation: modalIn 0.24s var(--ease-standard) both;
+}
+
+@keyframes toastSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.toast-item {
+  animation: toastSlideIn 0.26s var(--ease-standard) both;
+}
+
+@keyframes skeletonShimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Hero Animated Bus & Highway Stage */
+@keyframes roadDashMove {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-160px);
+  }
+}
+
+@keyframes cloudDrift {
+  0% {
+    transform: translateX(-12%);
+  }
+  50% {
+    transform: translateX(8%);
+  }
+  100% {
+    transform: translateX(-12%);
+  }
+}
+
+@keyframes busCruise {
+  0% {
+    transform: translateX(-18%);
+  }
+  50% {
+    transform: translateX(22%);
+  }
+  100% {
+    transform: translateX(-18%);
+  }
+}
+
+@keyframes busSuspension {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2.5px);
+  }
+}
+
+@keyframes wheelSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes qrReveal {
+  from {
+    opacity: 0;
+    transform: scale(0.88);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0);
+  }
+}
+
+.anim-road-dashes {
+  animation: roadDashMove 1.15s linear infinite;
+}
+
+.anim-cloud-slow {
+  animation: cloudDrift 18s ease-in-out infinite;
+}
+
+.anim-bus-cruise {
+  animation: busCruise 11s ease-in-out infinite;
+}
+
+.anim-bus-suspension {
+  animation: busSuspension 0.55s ease-in-out infinite;
+}
+
+.anim-wheel {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wheelSpin 0.45s linear infinite;
+}
+
+.anim-float {
+  animation: floatGentle 5s ease-in-out infinite;
+}
+
+.anim-qr-reveal {
+  animation: qrReveal 0.45s var(--ease-standard) both;
+}
+
+/* Intersection Observer Scroll Reveal */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.45s var(--ease-standard), transform 0.45s var(--ease-standard);
+}
+
+.reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Strict Accessibility: Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal-on-scroll {
+    opacity: 1;
+    transform: none;
+  }
+}

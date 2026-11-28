@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="nendaBg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1426" />
+      <stop offset="55%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#4338CA" />
+    </linearGradient>
+    <linearGradient id="nendaAccent" x1="120" y1="120" x2="392" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#DBEAFE" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#nendaBg)" />
+  <rect x="116" y="136" width="280" height="200" rx="44" fill="url(#nendaAccent)" />
+  <rect x="140" y="168" width="232" height="84" rx="20" fill="#0F172A" />
+  <path d="M156 184H356" stroke="#3B82F6" stroke-width="8" stroke-linecap="round" opacity="0.7" />
+  <circle cx="176" cy="292" r="18" fill="#4338CA" />
+  <circle cx="336" cy="292" r="18" fill="#4338CA" />
+  <rect x="216" y="282" width="80" height="20" rx="10" fill="#1E3A8A" opacity="0.3" />
+  <rect x="156" y="336" width="44" height="34" rx="12" fill="#93C5FD" />
+  <rect x="312" y="336" width="44" height="34" rx="12" fill="#93C5FD" />
+  <path d="M120 398H392" stroke="#60A5FA" stroke-width="10" stroke-linecap="round" opacity="0.55" />
+</svg>

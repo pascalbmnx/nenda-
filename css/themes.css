@@ -1,0 +1,75 @@
+/* Light & Dark Themes — Strict Surface & Contrast Pairing */
+:root,
+[data-theme="light"] {
+  --bg-canvas: #F5F7FB;
+  --bg-surface: #FFFFFF;
+  --bg-surface-elevated: #FFFFFF;
+  --bg-surface-subtle: #EDF1F8;
+  --bg-surface-hover: #E5EBF5;
+  --bg-hero-grad: linear-gradient(150deg, #0B1426 0%, #132242 52%, #1E3269 100%);
+  --bg-glass: rgba(255, 255, 255, 0.86);
+
+  --text-primary: #0B1426;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+  --text-inverse: #FFFFFF;
+
+  --border-hairline: rgba(15, 23, 42, 0.09);
+  --border-strong: rgba(15, 23, 42, 0.16);
+
+  --accent-primary: #4338CA;
+  --accent-primary-hover: #3730A3;
+  --accent-secondary: #2563EB;
+  --accent-soft: rgba(67, 56, 202, 0.09);
+  --accent-soft-text: #3730A3;
+
+  --shadow-sm: 0 1px 3px rgba(11, 20, 38, 0.05), 0 1px 2px rgba(11, 20, 38, 0.04);
+  --shadow-md: 0 10px 28px -6px rgba(11, 20, 38, 0.08), 0 4px 10px -4px rgba(11, 20, 38, 0.04);
+  --shadow-lg: 0 22px 48px -12px rgba(11, 20, 38, 0.14);
+
+  --seat-available-bg: #F1F5F9;
+  --seat-available-border: #CBD5E1;
+  --seat-occupied-bg: #E2E8F0;
+  --seat-occupied-text: #94A3B8;
+  --seat-premium-bg: #EEF2FF;
+  --seat-premium-border: #818CF8;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #070D19;
+  --bg-surface: #0F182B;
+  --bg-surface-elevated: #15213A;
+  --bg-surface-subtle: #182540;
+  --bg-surface-hover: #1E2E4F;
+  --bg-hero-grad: linear-gradient(155deg, #050912 0%, #0B1426 55%, #1A2B5C 100%);
+  --bg-glass: rgba(15, 24, 43, 0.88);
+
+  --text-primary: #F1F5F9;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+  --text-inverse: #070D19;
+
+  --border-hairline: rgba(226, 232, 240, 0.1);
+  --border-strong: rgba(226, 232, 240, 0.2);
+
+  --accent-primary: #6366F1;
+  --accent-primary-hover: #818CF8;
+  --accent-secondary: #3B82F6;
+  --accent-soft: rgba(99, 102, 241, 0.16);
+  --accent-soft-text: #A5B4FC;
+
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 12px 30px -6px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 24px 52px -12px rgba(0, 0, 0, 0.55);
+
+  --seat-available-bg: #182540;
+  --seat-available-border: #334155;
+  --seat-occupied-bg: #111827;
+  --seat-occupied-text: #475569;
+  --seat-premium-bg: rgba(99, 102, 241, 0.18);
+  --seat-premium-border: #6366F1;
+}
+
+[data-theme="dark"] body {
+  letter-spacing: 0.005em;
+}
